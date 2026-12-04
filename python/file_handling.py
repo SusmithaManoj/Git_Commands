@@ -1,0 +1,15 @@
+# file=open("demo.txt","r")
+# data=file.readlines()
+# print(data)
+# file.close()
+# # print("append success")
+# try:
+#     file=open("s.txt","r")
+#     print(file.read())
+#     file.close()
+# except FileNotFoundError:
+#     print("file is not found")
+file=open("s.txt","r+")
+file.write("Welcome to new file")
+file.close()
+print("created successfully")
