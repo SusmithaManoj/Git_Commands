@@ -28,4 +28,5 @@ print("CHECK WHETHER IT IS ALPHANUM:",name.isalnum())
 print("SPLIT:",name.split())
 print("JOIN:","".join(name))
 print("INDEX POSISTION:",name.index("a"))
+print("end")
 
